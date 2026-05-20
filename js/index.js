@@ -1,11 +1,11 @@
 // Lista de redes sociais com nome e imagem local
 const redesSociais = [
   { nome: "Beguinha", imagem: "img/beguinha.jpg" },
-  { nome: "Felipe",   imagem: "img/felipe.jpg"   },
-  { nome: "Gui de brasilia",    imagem: "img/Gui-de-brasilia.jpg"    },
-  { nome: "Sandrey",         imagem: "img/sandrey.jpg"         },
-  { nome: "Iago porto",   imagem: "img/iago-porto.jpg"   },
-  { nome: "Tavinho",    imagem: "img/tavinho.jpg"    },
+  { nome: "Felipe",   imagem: "img/felipe.jpg"},
+  { nome: "Gui de brasilia",    imagem: "img/Gui-de-brasilia.jpg"},
+  { nome: "Iago Porto",         imagem: "img/iago-porto.jpg"},
+  { nome: "Sandrey",   imagem: "img/sandrey.jpg"},
+  { nome: "Tavinho",    imagem: "img/tavinho.jpg"},
 ];
 
 // Começa todos os votos zerados
@@ -94,6 +94,7 @@ function mostrarResultado() {
 
   resultado.style.display = "block";
 }
+
 
 // Inicia o jogo quando a página carregar
 sortearPar();
